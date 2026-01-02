@@ -1,0 +1,125 @@
+{
+  "ground_mammal": {
+    "category": "ground_mammal",
+    "n_samples": 50,
+    "ambient_dim": 100,
+    "volume": {
+      "packing_radius": 0.47796511367025785,
+      "n_packed_balls": 39,
+      "packing_efficiency": 0.78,
+      "estimated_volume": 0.06188632785030517,
+      "effective_dimension": 10
+    },
+    "metric_entropy": {
+      "epsilons": [
+        0.8487909173383786,
+        0.8439731998079416,
+        0.8391828275302977,
+        0.8344196452944272,
+        0.8296834987702846,
+        0.8249742345037981,
+        0.8202916999118978,
+        0.8156357432775715
+      ],
+      "covering_numbers": [
+        49,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "packing_numbers": [
+        49,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "metric_entropy": [
+        5.643856189774724,
+        5.672425341971495,
+        5.672425341971495,
+        5.672425341971495,
+        5.672425341971495,
+        5.672425341971495,
+        5.672425341971495,
+        5.672425341971495
+      ],
+      "entropy_dimension": 0.2899115451806839,
+      "min_distance": 0.8487909173383786,
+      "max_distance": 1.631271486555143
+    },
+    "rate_distortion": {
+      "rates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "distortions": [
+        0.6661029240357049,
+        0.6150050178467901,
+        0.5489833801692219,
+        0.3962446340244932,
+        0.16679904246347846,
+        1.0948035019389702e-33
+      ],
+      "codebook_sizes": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        50
+      ],
+      "rd_efficiency": [
+        0.051097906188914854,
+        0.06602163767756819,
+        0.15273874614472865,
+        0.22944559156101477,
+        0.16679904246347846
+      ],
+      "optimal_bits": 5,
+      "optimal_codebook_size": 32,
+      "final_distortion": 1.0948035019389702e-33
+    },
+    "differential_entropy": {
+      "differential_entropy_nats": -79.56618505375575,
+      "differential_entropy_bits": -114.78974059950698,
+      "gaussian_entropy_bits": -806.1052392730536,
+      "entropy_ratio": 0
+    },
+    "effective_dimension": {
+      "participation_ratio": 23.041671661789593,
+      "dim_95_variance": 36,
+      "dim_twonn": 30.28060626084313,
+      "dim_correlation": 6.3019818767030396,
+      "effective_dim_mean": 29.774092640877573
+    },
+    "encoding_capacity": {
+      "resolution": 0.12367399201529364,
+      "covering_number": 50,
+      "capacity_bits": 5.672425341971495,
+      "bits_per_dimension": 0.1905154729781315,
+      "max_capacity_bits": 5.643856189774724,
+      "capacity_efficiency": 1.005061991524258
+    },
+    "summary": {
+      "n_samples": 50,
+      "effective_dim": 29.774092640877573,
+      "entropy_bits": -114.78974059950698,
+      "entropy_dimension": 0.2899115451806839,
+      "optimal_bits": 5,
+      "capacity_bits": 5.672425341971495,
+      "bits_per_dim": 0.1905154729781315
+    }
+  }
+}

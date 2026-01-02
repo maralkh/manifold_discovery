@@ -1,0 +1,32 @@
+{
+  "outliers": {
+    "high": {},
+    "low": {},
+    "summary": {
+      "outlier_counts": {
+        "ground_mammal": 0
+      },
+      "most_outlying": [
+        "ground_mammal",
+        0
+      ],
+      "outlier_details": {
+        "ground_mammal": []
+      }
+    }
+  },
+  "isolation_scores": {
+    "ground_mammal": NaN
+  },
+  "groups": {
+    "high_capacity_high_dim": [
+      "ground_mammal"
+    ],
+    "high_capacity_low_dim": [],
+    "low_capacity_high_dim": [],
+    "low_capacity_low_dim": [],
+    "high_efficiency": [],
+    "low_efficiency": [],
+    "outliers": []
+  }
+}

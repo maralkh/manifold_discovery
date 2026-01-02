@@ -1,0 +1,19 @@
+# Core dependencies
+numpy>=1.20.0
+scipy>=1.7.0
+scikit-learn>=1.0.0
+matplotlib>=3.4.0
+
+# Phase 1: Data Preparation
+requests>=2.25.0
+gensim>=4.0.0
+
+# Phase 2: Intrinsic Dimensionality
+# (uses scipy and sklearn - included above)
+
+# Phase 3: Topological Analysis
+ripser>=0.6.0
+persim>=0.3.0
+
+# Phase 4: Manifold Learning (to be added)
+# umap-learn

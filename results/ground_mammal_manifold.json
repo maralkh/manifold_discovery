@@ -1,0 +1,68 @@
+{
+  "category": "ground_mammal",
+  "n_samples": 50,
+  "original_dim": 100,
+  "target_dim": 2,
+  "metrics": {
+    "t-SNE": {
+      "trustworthiness": 0.7684637681159421,
+      "continuity": 0.7780869565217392,
+      "neighborhood_preservation": 0.476,
+      "distance_correlation": 0.6018625580822086
+    },
+    "Isomap": {
+      "trustworthiness": 0.7252753623188406,
+      "continuity": 0.7915942028985508,
+      "neighborhood_preservation": 0.4,
+      "distance_correlation": 0.5971301023259131
+    },
+    "LLE": {
+      "trustworthiness": 0.7180289855072464,
+      "continuity": 0.7631304347826087,
+      "neighborhood_preservation": 0.386,
+      "distance_correlation": 0.530789216789808
+    },
+    "Spectral": {
+      "trustworthiness": 0.719072463768116,
+      "continuity": 0.8031304347826087,
+      "neighborhood_preservation": 0.434,
+      "distance_correlation": 0.5570817017123982
+    },
+    "MDS": {
+      "trustworthiness": 0.728,
+      "continuity": 0.7473623188405798,
+      "neighborhood_preservation": 0.394,
+      "distance_correlation": 0.6091368921936616
+    }
+  },
+  "timing": {
+    "t-SNE": 0.16643047332763672,
+    "Isomap": 0.008150100708007812,
+    "LLE": 0.005480527877807617,
+    "Spectral": 0.005959033966064453,
+    "MDS": 0.2039928436279297
+  },
+  "best_method": "t-SNE",
+  "ranking": [
+    [
+      "t-SNE",
+      0.7058705009196964
+    ],
+    [
+      "Spectral",
+      0.6836859373517309
+    ],
+    [
+      "Isomap",
+      0.6788586540950869
+    ],
+    [
+      "MDS",
+      0.6684826912343527
+    ],
+    [
+      "LLE",
+      0.6581385071711897
+    ]
+  ]
+}
